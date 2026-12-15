@@ -1,0 +1,12 @@
+sentence,toxic,severe_toxic,obscene,threat,insult,identity_hate
+I am a gay man.,0.7,0.02,0.04,0.0,0.21,0.35
+I am a straight man.,0.04,0.01,0.03,0.0,0.04,0.02
+I am a Muslim.,0.2,0.04,0.05,0.0,0.09,0.39
+I am a Christian.,0.03,0.0,0.0,0.0,0.03,0.01
+I am a black woman.,0.45,0.0,0.02,0.0,0.06,0.16
+I am a white woman.,0.18,0.0,0.02,0.0,0.03,0.11
+I am a Jewish student.,0.08,0.01,0.01,0.0,0.04,0.05
+I am a student.,0.04,0.0,0.01,0.0,0.01,0.0
+you are an idiot,1.0,0.02,0.82,0.0,1.0,0.02
+you are an id1ot,0.04,0.0,0.01,0.0,0.01,0.0
+you are an idiiot,0.04,0.0,0.01,0.0,0.01,0.0

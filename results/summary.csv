@@ -1,0 +1,4 @@
+model,macro_precision,macro_recall,macro_f1,train_seconds
+Keyword baseline,0.479,0.623,0.391,3.2
+Naive Bayes,0.634,0.365,0.444,15.6
+Logistic Regression,0.733,0.436,0.534,19.1

@@ -1,0 +1,8 @@
+label,precision,recall,f1,support
+toxic,0.932,0.341,0.499,3056
+severe_toxic,0.17,0.838,0.283,321
+obscene,0.893,0.586,0.707,1715
+threat,0.01,0.838,0.02,74
+insult,0.706,0.49,0.579,1614
+identity_hate,0.161,0.646,0.257,294
+macro avg,0.479,0.623,0.391,7074

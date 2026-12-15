@@ -1,0 +1,43 @@
+rows: 159,571  train: 127,656  test: 31,915
+               count  percent
+toxic          15294     9.58
+severe_toxic    1595     1.00
+obscene         8449     5.29
+threat           478     0.30
+insult          7877     4.94
+identity_hate   1405     0.88
+
+Keyword baseline (train time 3.4s)
+        label  precision  recall    f1  support
+        toxic      0.932   0.341 0.499     3056
+ severe_toxic      0.170   0.838 0.283      321
+      obscene      0.893   0.586 0.707     1715
+       threat      0.010   0.838 0.020       74
+       insult      0.706   0.490 0.579     1614
+identity_hate      0.161   0.646 0.257      294
+    macro avg      0.479   0.623 0.391     7074
+
+Naive Bayes (train time 16.5s)
+        label  precision  recall    f1  support
+        toxic      0.853   0.579 0.690     3056
+ severe_toxic      0.498   0.336 0.401      321
+      obscene      0.842   0.579 0.686     1715
+       threat      0.400   0.027 0.051       74
+       insult      0.747   0.522 0.614     1614
+identity_hate      0.462   0.146 0.222      294
+    macro avg      0.634   0.365 0.444     7074
+
+Logistic Regression (train time 19.8s)
+        label  precision  recall    f1  support
+        toxic      0.889   0.672 0.765     3056
+ severe_toxic      0.506   0.265 0.348      321
+      obscene      0.900   0.680 0.775     1715
+       threat      0.615   0.216 0.320       74
+       insult      0.799   0.553 0.654     1614
+identity_hate      0.691   0.228 0.343      294
+    macro avg      0.733   0.436 0.534     7074
+
+              model  macro_precision  macro_recall  macro_f1  train_seconds
+   Keyword baseline            0.479         0.623     0.391            3.4
+        Naive Bayes            0.634         0.365     0.444           16.5
+Logistic Regression            0.733         0.436     0.534           19.8
